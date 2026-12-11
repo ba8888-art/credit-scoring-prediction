@@ -1,0 +1,83 @@
+{
+  "dataset": "UCI Default of Credit Card Clients",
+  "rows": 30000,
+  "raw_features": 23,
+  "engineered_features": 65,
+  "positive_rate": 0.2212,
+  "test_size": 6000,
+  "models": {
+    "LogisticRegression": {
+      "model": "LogisticRegression",
+      "AUC": 0.7655,
+      "KS": 0.4061,
+      "Precision": 0.6611,
+      "Recall": 0.3602,
+      "F1": 0.4663
+    },
+    "RandomForest": {
+      "model": "RandomForest",
+      "AUC": 0.7802,
+      "KS": 0.4255,
+      "Precision": 0.663,
+      "Recall": 0.3632,
+      "F1": 0.4693
+    },
+    "XGBoost": {
+      "model": "XGBoost",
+      "AUC": 0.7831,
+      "KS": 0.4303,
+      "Precision": 0.6622,
+      "Recall": 0.3738,
+      "F1": 0.4778
+    },
+    "XGBoost+SMOTE": {
+      "model": "XGBoost+SMOTE",
+      "AUC": 0.7642,
+      "KS": 0.4059,
+      "Precision": 0.5667,
+      "Recall": 0.4544,
+      "F1": 0.5044
+    }
+  },
+  "ablation": {
+    "baseline_no_feature_engineering": {
+      "model": "XGBoost-baseline",
+      "AUC": 0.7554,
+      "KS": 0.3945,
+      "Precision": 0.6175,
+      "Recall": 0.3504,
+      "F1": 0.4471
+    }
+  },
+  "best_model": "XGBoost",
+  "ks_threshold": 0.2724,
+  "best_params": {
+    "LogisticRegression": {
+      "clf__C": "1.0"
+    },
+    "RandomForest": {
+      "max_depth": "8",
+      "min_samples_leaf": "5",
+      "n_estimators": "200"
+    },
+    "XGBoost": {
+      "colsample_bytree": "1.0",
+      "learning_rate": "0.03",
+      "max_depth": "3",
+      "n_estimators": "300",
+      "subsample": "0.8"
+    }
+  },
+  "top_features": {
+    "DELAY_MAX": 0.3553999960422516,
+    "DELAY_COUNT": 0.13269999623298645,
+    "PAY_0_2": 0.07890000194311142,
+    "DELAY_MEAN": 0.049300000071525574,
+    "PAY_0_0": 0.023900000378489494,
+    "BILL_MEAN": 0.02280000038444996,
+    "BILL_STD": 0.01510000042617321,
+    "PAY_0_3": 0.014999999664723873,
+    "PAY_MEAN": 0.014800000004470348,
+    "UTIL": 0.012500000186264515
+  }
+}
