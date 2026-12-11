@@ -35,16 +35,16 @@
 
 最优模型 XGBoost 的 ROC 与 KS 曲线：
 
-![ROC Curves](figures/roc_curves.png)
-![KS Curve](figures/ks_curve.png)
+![ROC Curves](roc_curves.png)
+![KS Curve](ks_curve.png)
 
 特征重要性（XGBoost）：
 
-![Feature Importance](figures/feature_importance.png)
+![Feature Importance](feature_importance.png)
 
 KS 最优阈值下的混淆矩阵：
 
-![Confusion Matrix](figures/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ### 一点观察
 
@@ -71,7 +71,10 @@ python credit_scoring.py
 ├── credit_scoring.py      # 主流程：清洗 → 特征工程 → 建模 → 评估 → 出图
 ├── requirements.txt
 ├── results.json           # 运行结果（指标、最优参数、重要特征）
-├── figures/               # ROC / KS 曲线、特征重要性、混淆矩阵
+├── roc_curves.png         # ROC 曲线
+├── ks_curve.png           # KS 曲线
+├── feature_importance.png # 特征重要性
+├── confusion_matrix.png   # 混淆矩阵
 └── data/                  # 数据集（需自行下载，见上）
 ```
 
